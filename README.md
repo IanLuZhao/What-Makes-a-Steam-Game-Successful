@@ -1,1 +1,1 @@
-# What-Makes-a-Steam-Game-Successful-
+# What-Makes-a-Steam-Game-Successful
